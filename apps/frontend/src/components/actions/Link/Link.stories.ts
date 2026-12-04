@@ -8,6 +8,7 @@ const meta = preview.meta({
   component: Link,
   tags: ["autodocs", "version:0.0.1", "new", "alpha"],
   args: {
+    // @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
     slots: {
       default: "Link",
     },
@@ -64,6 +65,7 @@ const meta = preview.meta({
   },
 });
 
+// @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
 export const Primary = meta.story({
   args: {
     color: "primary",
@@ -72,6 +74,7 @@ export const Primary = meta.story({
   },
 });
 
+// @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
 export const Secondary = meta.story({
   args: {
     color: "secondary",
@@ -80,6 +83,7 @@ export const Secondary = meta.story({
   },
 });
 
+// @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
 export const Neutral = meta.story({
   args: {
     color: "neutral",
@@ -88,6 +92,7 @@ export const Neutral = meta.story({
   },
 });
 
+// @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
 export const Disabled = meta.story({
   args: {
     disabled: true,
@@ -96,6 +101,7 @@ export const Disabled = meta.story({
   },
 });
 
+// @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
 export const External = meta.story({
   args: {
     href: "https://example.com",
@@ -105,6 +111,7 @@ export const External = meta.story({
   },
 });
 
+// @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
 export const Sizes = meta.story({
   args: {
     href: "/",

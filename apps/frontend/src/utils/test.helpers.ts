@@ -81,8 +81,8 @@ export function createTestDom(html: string): {
   close: () => Promise<void>;
 } {
   const window = new Window({
-    innerHeight: 768,
-    innerWidth: 1024,
+    height: 768,
+    width: 1024,
     url: "http://localhost:4321",
   });
   const doc = window.document as unknown as Document;
@@ -255,8 +255,8 @@ export async function renderAstroComponentToDom<
   const html = await astroContainer.renderToString(Component, options);
 
   const window = new Window({
-    innerHeight: 768,
-    innerWidth: 1024,
+    height: 768,
+    width: 1024,
     url: "http://localhost:4321",
   });
 

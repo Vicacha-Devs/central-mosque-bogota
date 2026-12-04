@@ -11,7 +11,7 @@ const dirname =
 
 export default getViteConfig({
   build: {
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         banner:
           "/* ﷽ - In the name of Allah, the Most Gracious, the Most Merciful */",

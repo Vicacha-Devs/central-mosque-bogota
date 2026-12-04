@@ -9,6 +9,7 @@ const meta = preview.meta({
   tags: ["autodocs", "version:0.0.1", "new", "alpha"],
   args: {
     name: "facebook",
+    // @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
     class: "w-10 h-10 fill-indigo-500",
   },
   argTypes: {

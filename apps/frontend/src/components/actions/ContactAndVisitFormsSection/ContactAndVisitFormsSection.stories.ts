@@ -1,10 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import ContactAndVisitFormsSection from "./ContactAndVisitFormsSection.astro";
 
-type ContactAndVisitFormsSectionProps = ComponentProps<
-  typeof ContactAndVisitFormsSection
->;
+type ContactAndVisitFormsSectionProps = Record<string, unknown>;
 
 export default {
   component: ContactAndVisitFormsSection,

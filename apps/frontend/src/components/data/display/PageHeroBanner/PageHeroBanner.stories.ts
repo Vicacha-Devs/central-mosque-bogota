@@ -1,8 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import PageHeroBanner from "./PageHeroBanner.astro";
 
-type TPageHeroBannerProps = ComponentProps<typeof PageHeroBanner>;
+type TPageHeroBannerProps = Record<string, unknown>;
 
 export default {
   title: "Components/Data/Display/PageHeroBanner",

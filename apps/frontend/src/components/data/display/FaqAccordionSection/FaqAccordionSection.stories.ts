@@ -1,8 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import FaqAccordionSection from "./FaqAccordionSection.astro";
 
-type FaqAccordionSectionProps = ComponentProps<typeof FaqAccordionSection>;
+type FaqAccordionSectionProps = Record<string, unknown>;
 
 export default {
   component: FaqAccordionSection,

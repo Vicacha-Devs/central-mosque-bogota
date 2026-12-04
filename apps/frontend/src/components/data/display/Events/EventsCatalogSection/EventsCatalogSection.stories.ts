@@ -1,8 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import EventsCatalogSection from "./EventsCatalogSection.astro";
 
-type EventsCatalogSectionProps = ComponentProps<typeof EventsCatalogSection>;
+type EventsCatalogSectionProps = Record<string, unknown>;
 
 export default {
   component: EventsCatalogSection,

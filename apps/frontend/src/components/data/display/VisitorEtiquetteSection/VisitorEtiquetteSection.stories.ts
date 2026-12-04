@@ -1,10 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import VisitorEtiquetteSection from "./VisitorEtiquetteSection.astro";
 
-type VisitorEtiquetteSectionProps = ComponentProps<
-  typeof VisitorEtiquetteSection
->;
+type VisitorEtiquetteSectionProps = Record<string, unknown>;
 
 export default {
   component: VisitorEtiquetteSection,

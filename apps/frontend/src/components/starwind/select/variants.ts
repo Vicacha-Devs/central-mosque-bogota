@@ -102,3 +102,7 @@ export const selectTrigger = tv({
 export const selectValue = tv({
   base: "pointer-events-none flex flex-1 text-start",
 });
+
+export const selectSearch = tv({
+  base: "placeholder:text-muted-foreground flex h-10 w-full rounded-md bg-transparent py-3 text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50",
+});

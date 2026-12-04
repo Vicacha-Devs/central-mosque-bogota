@@ -1,8 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import MediaArchiveSection from "./MediaArchiveSection.astro";
 
-type MediaArchiveSectionProps = ComponentProps<typeof MediaArchiveSection>;
+type MediaArchiveSectionProps = Record<string, unknown>;
 
 export default {
   component: MediaArchiveSection,

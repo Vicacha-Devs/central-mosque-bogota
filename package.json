@@ -44,6 +44,7 @@
   "packageManager": "pnpm@10.33.3",
   "pnpm": {
     "overrides": {
+      "@emnapi/runtime": "1.11.3",
       "@opentelemetry/api": "~1.9.0",
       "@strapi/sdk-plugin": "6.1.1",
       "better-sqlite3": "^13.0.3"

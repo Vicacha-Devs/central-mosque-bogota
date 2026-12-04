@@ -1,8 +1,6 @@
-import type { ComponentProps } from "astro/types";
-
 import FivePillarsSection from "./FivePillarsSection.astro";
 
-type FivePillarsSectionProps = ComponentProps<typeof FivePillarsSection>;
+type FivePillarsSectionProps = Record<string, unknown>;
 
 export default {
   component: FivePillarsSection,

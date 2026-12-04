@@ -73,6 +73,7 @@ export default defineConfig([
       "@stylistic/function-paren-newline": "off", // oxfmt owns this
       "@stylistic/implicit-arrow-linebreak": "off",
       "@stylistic/object-curly-newline": "off", // oxfmt owns this
+      "@stylistic/list-style": "off", // oxfmt owns this
       "@typescript-eslint/array-type": [
         "error",
         {

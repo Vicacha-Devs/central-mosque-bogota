@@ -11,6 +11,7 @@ const meta = preview.meta({
     name: "menu",
     size: "md",
     variant: "outlined",
+    // @ts-expect-error Storybook 11 CSF4 args typing cannot infer this component's props
     ariaLabel: "Icon",
   },
   argTypes: {

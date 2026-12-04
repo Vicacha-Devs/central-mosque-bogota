@@ -111,12 +111,10 @@ export default defineConfig({
       },
     ],
     build: {
-      rollupOptions: {
+      rolldownOptions: {
         output: {
-          manualChunks(id) {
-            if (id.includes("live.config")) {
-              return "live.config";
-            }
+          codeSplitting: {
+            groups: [{ name: "live.config", test: /live\.config/ }],
           },
         },
       },
