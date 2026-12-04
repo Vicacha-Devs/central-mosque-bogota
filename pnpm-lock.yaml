@@ -5,9 +5,6 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@vicacha-devs/strapi-plugin-bookings': file:../strapi-v5-extensions/packages/strapi-plugin-bookings
-  '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar
-  '@vicacha-devs/strapi-plugin-certificates': file:../strapi-v5-extensions/packages/strapi-plugin-certificates
   '@opentelemetry/api': ~1.9.0
   '@strapi/sdk-plugin': 6.1.1
   better-sqlite3: ^13.0.3
@@ -41,38 +38,38 @@ importers:
         specifier: 5.65.0
         version: 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
       '@vicacha-devs/strapi-plugin-bookings':
-        specifier: file:../../../strapi-v5-extensions/packages/strapi-plugin-bookings
-        version: file:../strapi-v5-extensions/packages/strapi-plugin-bookings(29b256a04f7d3323ad61b87472516b6c)
+        specifier: 1.1.1
+        version: 1.1.1(0d692415b3ce764524f09cc569eec1d0)
       '@vicacha-devs/strapi-plugin-broadcasts':
         specifier: 0.2.2
-        version: 0.2.2(b9be41453112b7fa0610f37464526d58)
+        version: 0.2.2(03b363ede41e48e3c7dda2842126133c)
       '@vicacha-devs/strapi-plugin-calendar':
-        specifier: file:../../../strapi-v5-extensions/packages/strapi-plugin-calendar
-        version: file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+        specifier: 1.1.3
+        version: 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       '@vicacha-devs/strapi-plugin-certificates':
-        specifier: file:../../../strapi-v5-extensions/packages/strapi-plugin-certificates
-        version: file:../strapi-v5-extensions/packages/strapi-plugin-certificates(29b256a04f7d3323ad61b87472516b6c)
+        specifier: 1.2.0
+        version: 1.2.0(0d692415b3ce764524f09cc569eec1d0)
       '@vicacha-devs/strapi-plugin-collapsible-nav':
         specifier: 1.0.1
         version: 1.0.1(@strapi/strapi@5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@vicacha-devs/strapi-plugin-donations':
         specifier: 1.1.2
-        version: 1.1.2(29b256a04f7d3323ad61b87472516b6c)
+        version: 1.1.2(0d692415b3ce764524f09cc569eec1d0)
       '@vicacha-devs/strapi-plugin-events':
         specifier: 1.1.1
-        version: 1.1.1(809715f2f5d128d3b3eb683df6ccd7fb)
+        version: 1.1.1(7e294b661418757082fc4bf94777e62a)
       '@vicacha-devs/strapi-plugin-global-search':
         specifier: 2.1.1
         version: 2.1.1(d7ec8a5165c3d945fb6978b52614cb3d)
       '@vicacha-devs/strapi-plugin-inbox':
         specifier: 1.1.4
-        version: 1.1.4(9ff65051dd38e5e22063840eb823b3ed)
+        version: 1.1.4(928603eca1c02541c700aed4fcc7283c)
       '@vicacha-devs/strapi-plugin-islam':
         specifier: 1.1.1
-        version: 1.1.1(29b256a04f7d3323ad61b87472516b6c)
+        version: 1.1.1(0d692415b3ce764524f09cc569eec1d0)
       '@vicacha-devs/strapi-plugin-media-feeds':
         specifier: 1.1.1
-        version: 1.1.1(809715f2f5d128d3b3eb683df6ccd7fb)
+        version: 1.1.1(7e294b661418757082fc4bf94777e62a)
       '@vicacha-devs/strapi-plugin-notes':
         specifier: 1.1.3
         version: 1.1.3(8167153f0f8d1a9a89f76fa579c956d3)
@@ -81,7 +78,7 @@ importers:
         version: 1.0.1(@strapi/strapi@5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@vicacha-devs/strapi-plugin-resources':
         specifier: 1.1.1
-        version: 1.1.1(b9be41453112b7fa0610f37464526d58)
+        version: 1.1.1(03b363ede41e48e3c7dda2842126133c)
       '@vicacha-devs/strapi-plugin-seo':
         specifier: 2.2.1
         version: 2.2.1(8167153f0f8d1a9a89f76fa579c956d3)
@@ -7132,8 +7129,8 @@ packages:
       shiki:
         optional: true
 
-  '@vicacha-devs/strapi-plugin-bookings@file:../strapi-v5-extensions/packages/strapi-plugin-bookings':
-    resolution: {directory: ../strapi-v5-extensions/packages/strapi-plugin-bookings, type: directory}
+  '@vicacha-devs/strapi-plugin-bookings@1.1.1':
+    resolution: {integrity: sha512-hrzpPW5kjowsTqIKo/ROR+vGhg0CGwjLtUKzRM67PLOovuKOKWjvsLpehEnXHpGIUIngyAJ2RZSkh19zw6XYAQ==}
     engines: {node: '>=20.16.0', pnpm: '>=10.0.0'}
     peerDependencies:
       '@strapi/sdk-plugin': 6.1.1
@@ -7157,8 +7154,8 @@ packages:
       react-router-dom: ^6.0.0
       styled-components: ^6.0.0
 
-  '@vicacha-devs/strapi-plugin-calendar@file:../strapi-v5-extensions/packages/strapi-plugin-calendar':
-    resolution: {directory: ../strapi-v5-extensions/packages/strapi-plugin-calendar, type: directory}
+  '@vicacha-devs/strapi-plugin-calendar@1.1.3':
+    resolution: {integrity: sha512-RDLXSwfwsaDNom7kcPwrSKd8ePwXkaaxMzXXDiPd7h6Jx1HcegVNog1OG00MxWA/NrhOnLoe2G6cquQ429liYQ==}
     engines: {node: '>=20.16.0', pnpm: '>=10.0.0'}
     peerDependencies:
       '@strapi/design-system': ^2.0.0
@@ -7169,8 +7166,8 @@ packages:
       react-router-dom: ^6.0.0
       styled-components: ^6.0.0
 
-  '@vicacha-devs/strapi-plugin-certificates@file:../strapi-v5-extensions/packages/strapi-plugin-certificates':
-    resolution: {directory: ../strapi-v5-extensions/packages/strapi-plugin-certificates, type: directory}
+  '@vicacha-devs/strapi-plugin-certificates@1.2.0':
+    resolution: {integrity: sha512-wELWpV/uGjZ/Yi+V/8k77blCIl3Wj/SPa01ygfvxhqPxzxxsjyHxmgFqL6Fdm6LMO/Xs5eOCHCPi+NZSOKoVWQ==}
     engines: {node: '>=20.16.0', pnpm: '>=10.0.0'}
     peerDependencies:
       '@strapi/sdk-plugin': 6.1.1
@@ -22641,13 +22638,13 @@ snapshots:
     optionalDependencies:
       shiki: 4.6.0
 
-  '@vicacha-devs/strapi-plugin-bookings@file:../strapi-v5-extensions/packages/strapi-plugin-bookings(29b256a04f7d3323ad61b87472516b6c)':
+  '@vicacha-devs/strapi-plugin-bookings@1.1.1(0d692415b3ce764524f09cc569eec1d0)':
     dependencies:
       '@strapi/design-system': 2.2.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.15)(@strapi/icons@2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/sdk-plugin': 6.1.1(@types/node@22.0.0)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.65.0)(terser@5.51.2)(yaml@2.9.1)
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 8.1.3(@types/react@18.3.12)(react@18.3.1)(typescript@5.7.2)
@@ -22667,12 +22664,12 @@ snapshots:
       - codemirror
       - typescript
 
-  '@vicacha-devs/strapi-plugin-broadcasts@0.2.2(b9be41453112b7fa0610f37464526d58)':
+  '@vicacha-devs/strapi-plugin-broadcasts@0.2.2(03b363ede41e48e3c7dda2842126133c)':
     dependencies:
       '@strapi/design-system': 2.3.1(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@strapi/icons@2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 6.8.9(react@18.3.1)(typescript@5.7.2)
@@ -22681,7 +22678,7 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@vicacha-devs/strapi-plugin-calendar@file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)':
+  '@vicacha-devs/strapi-plugin-calendar@1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)':
     dependencies:
       '@fullcalendar/core': 6.1.22
       '@fullcalendar/daygrid': 6.1.22(@fullcalendar/core@6.1.22)
@@ -22702,13 +22699,13 @@ snapshots:
     transitivePeerDependencies:
       - typescript
 
-  '@vicacha-devs/strapi-plugin-certificates@file:../strapi-v5-extensions/packages/strapi-plugin-certificates(29b256a04f7d3323ad61b87472516b6c)':
+  '@vicacha-devs/strapi-plugin-certificates@1.2.0(0d692415b3ce764524f09cc569eec1d0)':
     dependencies:
       '@strapi/design-system': 2.2.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.15)(@strapi/icons@2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/sdk-plugin': 6.1.1(@types/node@22.0.0)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.65.0)(terser@5.51.2)(yaml@2.9.1)
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 8.1.3(@types/react@18.3.12)(react@18.3.1)(typescript@5.7.2)
@@ -22734,14 +22731,14 @@ snapshots:
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
 
-  '@vicacha-devs/strapi-plugin-donations@1.1.2(29b256a04f7d3323ad61b87472516b6c)':
+  '@vicacha-devs/strapi-plugin-donations@1.1.2(0d692415b3ce764524f09cc569eec1d0)':
     dependencies:
       '@strapi/design-system': 2.2.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.15)(@strapi/icons@2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/sdk-plugin': 6.1.1(@types/node@22.0.0)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.65.0)(terser@5.51.2)(yaml@2.9.1)
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
-      '@vicacha-devs/strapi-plugin-certificates': file:../strapi-v5-extensions/packages/strapi-plugin-certificates(29b256a04f7d3323ad61b87472516b6c)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-certificates': 1.2.0(0d692415b3ce764524f09cc569eec1d0)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 8.1.3(@types/react@18.3.12)(react@18.3.1)(typescript@5.7.2)
@@ -22761,13 +22758,13 @@ snapshots:
       - codemirror
       - typescript
 
-  '@vicacha-devs/strapi-plugin-events@1.1.1(809715f2f5d128d3b3eb683df6ccd7fb)':
+  '@vicacha-devs/strapi-plugin-events@1.1.1(7e294b661418757082fc4bf94777e62a)':
     dependencies:
       '@strapi/design-system': 2.3.1(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@strapi/icons@2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/sdk-plugin': 6.1.1(@types/node@22.0.0)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.65.0)(terser@5.51.2)(yaml@2.9.1)
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 8.1.3(@types/react@18.3.12)(react@18.3.1)(typescript@5.7.2)
@@ -22787,7 +22784,7 @@ snapshots:
       react-router-dom: 6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       styled-components: 6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
 
-  '@vicacha-devs/strapi-plugin-inbox@1.1.4(9ff65051dd38e5e22063840eb823b3ed)':
+  '@vicacha-devs/strapi-plugin-inbox@1.1.4(928603eca1c02541c700aed4fcc7283c)':
     dependencies:
       '@strapi/design-system': 2.2.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.15)(@strapi/icons@2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
@@ -22800,9 +22797,9 @@ snapshots:
       strapi-plugin-form-builder-cms: 1.1.0-rc.2(71b3a61c4c72a18934f7c5fa6f79d7db)
       styled-components: 6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     optionalDependencies:
-      '@vicacha-devs/strapi-plugin-bookings': file:../strapi-v5-extensions/packages/strapi-plugin-bookings(29b256a04f7d3323ad61b87472516b6c)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
-      '@vicacha-devs/strapi-plugin-certificates': file:../strapi-v5-extensions/packages/strapi-plugin-certificates(29b256a04f7d3323ad61b87472516b6c)
+      '@vicacha-devs/strapi-plugin-bookings': 1.1.1(0d692415b3ce764524f09cc569eec1d0)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-certificates': 1.2.0(0d692415b3ce764524f09cc569eec1d0)
     transitivePeerDependencies:
       - '@babel/runtime'
       - '@codemirror/autocomplete'
@@ -22817,13 +22814,13 @@ snapshots:
       - codemirror
       - typescript
 
-  '@vicacha-devs/strapi-plugin-islam@1.1.1(29b256a04f7d3323ad61b87472516b6c)':
+  '@vicacha-devs/strapi-plugin-islam@1.1.1(0d692415b3ce764524f09cc569eec1d0)':
     dependencies:
       '@strapi/design-system': 2.2.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.43.15)(@strapi/icons@2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.2.0(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/sdk-plugin': 6.1.1(@types/node@22.0.0)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.65.0)(terser@5.51.2)(yaml@2.9.1)
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 8.1.3(@types/react@18.3.12)(react@18.3.1)(typescript@5.7.2)
@@ -22843,13 +22840,13 @@ snapshots:
       - codemirror
       - typescript
 
-  '@vicacha-devs/strapi-plugin-media-feeds@1.1.1(809715f2f5d128d3b3eb683df6ccd7fb)':
+  '@vicacha-devs/strapi-plugin-media-feeds@1.1.1(7e294b661418757082fc4bf94777e62a)':
     dependencies:
       '@strapi/design-system': 2.3.1(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@strapi/icons@2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/sdk-plugin': 6.1.1(@types/node@22.0.0)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.65.0)(terser@5.51.2)(yaml@2.9.1)
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 8.1.3(@types/react@18.3.12)(react@18.3.1)(typescript@5.7.2)
@@ -22899,12 +22896,12 @@ snapshots:
       - encoding
       - supports-color
 
-  '@vicacha-devs/strapi-plugin-resources@1.1.1(b9be41453112b7fa0610f37464526d58)':
+  '@vicacha-devs/strapi-plugin-resources@1.1.1(03b363ede41e48e3c7dda2842126133c)':
     dependencies:
       '@strapi/design-system': 2.3.1(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@strapi/icons@2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)))(@types/react-dom@18.3.1)(@types/react@18.3.12)(codemirror@5.65.21)(date-fns@2.30.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/icons': 2.3.1(@types/react@18.3.12)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))
       '@strapi/strapi': 5.65.0(@babel/runtime@7.29.10)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/lint@6.9.7)(@codemirror/search@6.7.2)(@codemirror/theme-one-dark@6.1.3)(@emotion/is-prop-valid@1.4.0)(@swc/helpers@0.5.23)(@types/hoist-non-react-statics@3.3.7(@types/react@18.3.12))(@types/koa@2.15.2)(@types/node@22.0.0)(@types/react-dom@18.3.1)(@types/react@18.3.12)(better-sqlite3@13.0.3)(codemirror@5.65.21)(date-fns@2.30.0)(esbuild@0.28.2)(jiti@2.7.0)(koa@2.16.4)(lightningcss@1.33.0)(pg@8.13.0)(react-dom@18.3.1(react@18.3.1))(react-router-dom@6.30.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react@18.3.1)(redux@5.0.1)(styled-components@6.1.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(terser@5.51.2)(ts-toolbelt@9.6.0)(type-fest@4.41.0)(yaml@2.9.1)
-      '@vicacha-devs/strapi-plugin-calendar': file:../strapi-v5-extensions/packages/strapi-plugin-calendar(5c844abd4c3f7ee770019a8ab96c9cbd)
+      '@vicacha-devs/strapi-plugin-calendar': 1.1.3(5c844abd4c3f7ee770019a8ab96c9cbd)
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-intl: 6.8.9(react@18.3.1)(typescript@5.7.2)

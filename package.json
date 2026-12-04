@@ -44,9 +44,6 @@
   "packageManager": "pnpm@10.33.3",
   "pnpm": {
     "overrides": {
-      "@vicacha-devs/strapi-plugin-bookings": "file:../strapi-v5-extensions/packages/strapi-plugin-bookings",
-      "@vicacha-devs/strapi-plugin-calendar": "file:../strapi-v5-extensions/packages/strapi-plugin-calendar",
-      "@vicacha-devs/strapi-plugin-certificates": "file:../strapi-v5-extensions/packages/strapi-plugin-certificates",
       "@opentelemetry/api": "~1.9.0",
       "@strapi/sdk-plugin": "6.1.1",
       "better-sqlite3": "^13.0.3"
