@@ -10,6 +10,7 @@ Thumbs.db
 
 # Dependencies & Build Outputs
 node_modules/
+.turbo/
 dist/
 .astro/
 .strapi/
