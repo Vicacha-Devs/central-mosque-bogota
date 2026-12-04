@@ -57,4 +57,38 @@ describe("rss.xml API route", () => {
     } as never);
     expect(await response.text()).toContain("<rss version=\u00222.0\u0022>");
   });
+
+  test("should fall back to the generated feed when upstream is not RSS or has an unsupported content type", async () => {
+    // Move past any open circuit-breaker window left by earlier offline tests
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(Date.now() + 3_600_000);
+    vi.stubGlobal(
+      "fetch",
+      vi
+        .fn()
+        .mockResolvedValueOnce(
+          new Response("<html></html>", {
+            status: 200,
+            headers: { "content-type": "text/html" },
+          })
+        )
+        .mockResolvedValueOnce(
+          new Response("plain text without feed", {
+            status: 200,
+            headers: { "content-type": "application/xml" },
+          })
+        )
+    );
+
+    for (let i = 0; i < 2; i++) {
+      const response = await GET({
+        url: new URL("http://localhost:4321/api/media-feeds/rss.xml?locale=en"),
+        site: new URL("https://example.org"),
+      } as never);
+      const body = await response.text();
+      expect(body).toContain("<language>en</language>");
+      expect(body).toContain("https://example.org/en/media");
+    }
+    vi.useRealTimers();
+  });
 });
