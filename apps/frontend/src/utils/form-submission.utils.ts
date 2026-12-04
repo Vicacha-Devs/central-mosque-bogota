@@ -75,13 +75,11 @@ export function bindJsonFormSubmission(options: TBindJsonFormOptions): void {
   boundForms.add(form);
 
   const syncFieldAriaInvalid = (target: EventTarget | null): void => {
-    if (
-      !(
-        target instanceof HTMLInputElement ||
-        target instanceof HTMLTextAreaElement ||
-        target instanceof HTMLSelectElement
-      )
-    ) {
+    if (!(
+      target instanceof HTMLInputElement ||
+      target instanceof HTMLTextAreaElement ||
+      target instanceof HTMLSelectElement
+    )) {
       return;
     }
     let isUserInvalid: boolean;
