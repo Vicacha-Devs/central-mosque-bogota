@@ -218,7 +218,13 @@ const translatePath = useTranslatedPath(lang);
         class="flex flex-col gap-2"
       >
         <div class="hidden" aria-hidden="true">
-          <input name="website" type="text" tabindex="-1" autocomplete="off" />
+          <input
+            name="website"
+            aria-label="Leave this field empty"
+            type="text"
+            tabindex="-1"
+            autocomplete="off"
+          />
         </div>
         <label
           for="footer-newsletter-email"
