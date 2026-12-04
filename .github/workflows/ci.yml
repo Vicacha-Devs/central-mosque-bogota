@@ -84,6 +84,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --no-frozen-lockfile
 
+      - name: Clone sibling strapi-v5-extensions (backend contract tests import plugin sources)
+        run: |
+          git clone --depth 1 https://github.com/Vicacha-Devs/strapi-v5-extensions.git ../strapi-v5-extensions
+          (cd ../strapi-v5-extensions && pnpm install --no-frozen-lockfile)
+
       - name: Run full monorepo verification gate (pnpm verify)
         run: pnpm verify
 
