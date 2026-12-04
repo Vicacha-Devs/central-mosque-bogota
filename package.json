@@ -4,6 +4,11 @@
   "private": true,
   "description": "Central Mosque of Bogotá (Mezquita Central Abu Bakr As-Siddiq) — Full-Stack Monorepo (Astro 7 SSR Frontend, Strapi v5 CMS Backend, and Astro Starlight + Pele + TypeDoc Documentation)",
   "scripts": {
+    "dev": "turbo run dev develop",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "test": "turbo run test test:unit",
     "dev:frontend": "pnpm --filter frontend dev",
     "dev:backend": "pnpm --filter @central-mosque-bogota/backend develop",
     "dev:docs": "pnpm --filter @central-mosque-bogota/docs dev",
@@ -32,6 +37,9 @@
   "engines": {
     "node": ">=24",
     "pnpm": ">=10"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0"
   },
   "packageManager": "pnpm@10.33.3",
   "pnpm": {
