@@ -19,9 +19,6 @@ import type { Core } from '@strapi/strapi';
  *    Remove the `plugin::preview-button` `listViewColumn: true` bootstrap default (lines 59-83)
  *    and section 4 (`noBorder: true` dist chunk patch) once `strapi-plugin-preview-button` merges
  *    the server `bootstrap` default and removes `noBorder` from `ListViewColumn`.
- * 4. [Patch B4 - strapi-plugin-navigation `plugin::*` content-type support]
- *    Remove section 2 (`strapi-plugin-navigation` dist patch) once `strapi-plugin-navigation` includes
- *    `plugin::` alongside `api::` for Content Manager shortcut links and selectable content types.
  */
 export function patchContentManagerAndPreviewLocalization(strapi?: Core.Strapi) {
   try {
@@ -269,36 +266,6 @@ export function patchContentManagerAndPreviewLocalization(strapi?: Core.Strapi) 
                 fs.rmSync(viteCacheDir, { recursive: true, force: true });
               }
             }
-          }
-        }
-      }
-    } catch {
-      // Ignore if read-only filesystem
-    }
-
-    // TODO(Patch B4): Remove when strapi-plugin-navigation supports `plugin::*` UIDs for Content Manager shortcut icons & dropdowns.
-    // 2. Patch strapi-plugin-navigation admin bundle so plugin::* content types also display
-    // the Content Manager shortcut icon on navigation item cards and in settings dropdowns.
-    try {
-      const navPkgPath = nodeRequire.resolve('strapi-plugin-navigation/package.json', {
-        paths: resolvePaths,
-      });
-      const navAdminDir = path.join(path.dirname(navPkgPath), 'dist/admin');
-      for (const file of ['index.mjs', 'index.js']) {
-        const p = path.join(navAdminDir, file);
-        if (fs.existsSync(p)) {
-          const raw = fs.readFileSync(p, 'utf8');
-          const patched = raw
-            .replace(
-              /\b([A-Za-z_$][\w$]*)\s*=\s*([A-Za-z_$][\w$]*)\?\.uid\.includes\("api::"\)/g,
-              '$1 = Boolean($2?.uid?.includes("api::") || $2?.uid?.includes("plugin::"))'
-            )
-            .replace(
-              /\(r \? \["api::", \.\.\.i\] : a\)/g,
-              '(r ? ["api::", "plugin::", ...i] : a)'
-            );
-          if (patched !== raw) {
-            fs.writeFileSync(p, patched, 'utf8');
           }
         }
       }
