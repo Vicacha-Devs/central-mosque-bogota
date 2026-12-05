@@ -4,6 +4,7 @@ Thumbs.db
 .idea/
 .vscode/*
 !.vscode/extensions.json
+!.vscode/settings.json
 
 # Archify temporary workspace & receipts (published diagrams live in docs/public/archify/)
 .archify/
