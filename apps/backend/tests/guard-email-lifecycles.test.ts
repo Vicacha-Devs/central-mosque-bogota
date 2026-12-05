@@ -412,11 +412,9 @@ describe('Central Mosque Backend — Public Submission Guard, Email Sanitization
     const { normalizeAuthorLayoutRows } = await import(
       '../src/bootstrap/field-metadata-enricher'
     );
-    const {
-      ALL_ADMIN_TRANSLATIONS,
-      translateEnumValue,
-      translateFieldLabel,
-    } = await import('../src/admin/translations');
+    const { ALL_ADMIN_TRANSLATIONS } = await import(
+      '../src/admin/translations'
+    );
     const { patchContentManagerAndPreviewLocalization } = await import(
       '../src/bootstrap/plugin-patches'
     );
@@ -459,8 +457,6 @@ describe('Central Mosque Backend — Public Submission Guard, Email Sanitization
     assert.equal(secondPass.changed, false);
 
     // Decoupled admin translations include localized labels for authorProfile & authorSlug
-    assert.equal(translateFieldLabel('authorProfile', 'es'), 'Perfil del Autor');
-    assert.equal(translateFieldLabel('authorSlug', 'es'), 'Slug del Autor');
     assert.equal(
       ALL_ADMIN_TRANSLATIONS.es[
         'content-manager.content-types.api::article.article.authorProfile'
@@ -475,12 +471,12 @@ describe('Central Mosque Backend — Public Submission Guard, Email Sanitization
     );
 
     // Enumeration values are capitalized and localized across en, es, ar, tr
-    assert.equal(translateEnumValue('scheduled', 'en'), 'Scheduled');
-    assert.equal(translateEnumValue('scheduled', 'es'), 'Programado');
-    assert.equal(translateEnumValue('in_person', 'en'), 'In Person');
-    assert.equal(translateEnumValue('in_person', 'es'), 'Presencial');
-    assert.equal(translateEnumValue('education', 'en'), 'Education');
-    assert.equal(translateEnumValue('education', 'es'), 'Educación');
+    assert.equal(ALL_ADMIN_TRANSLATIONS.en['scheduled'], 'Scheduled');
+    assert.equal(ALL_ADMIN_TRANSLATIONS.es['scheduled'], 'Programado');
+    assert.equal(ALL_ADMIN_TRANSLATIONS.en['in_person'], 'In Person');
+    assert.equal(ALL_ADMIN_TRANSLATIONS.es['in_person'], 'Presencial');
+    assert.equal(ALL_ADMIN_TRANSLATIONS.en['education'], 'Education');
+    assert.equal(ALL_ADMIN_TRANSLATIONS.es['education'], 'Educación');
     assert.equal(
       ALL_ADMIN_TRANSLATIONS.es['content-manager.enum.scheduled'],
       'Programado'
