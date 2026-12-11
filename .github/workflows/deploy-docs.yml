@@ -34,7 +34,14 @@ jobs:
           persist-credentials: false
 
       - name: Validate docker-compose.yml syntax
-        run: docker compose config -q
+        # `env_file` must exist, and `${VAR:?}` interpolation reads the shell,
+        # so supply CI-only placeholders (not real secrets).
+        env:
+          DATABASE_PASSWORD: ci-placeholder
+          TYPESENSE_API_KEY: ci-placeholder
+        run: |
+          cp apps/backend/.env.example apps/backend/.env
+          docker compose config -q
 
   build-docs:
     name: Build Starlight + TypeDoc Documentation
